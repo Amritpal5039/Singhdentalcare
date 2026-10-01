@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function Aboutus() {
   return (
@@ -8,7 +10,7 @@ export default function Aboutus() {
           Why Singh Dental Care.
         </h2>
         <p className="text-[19px] md:text-[21px] font-normal text-[#6e6e73] leading-[1.35] text-center mb-12">
-          Amritsar's leading super-specialty dental chain, dedicated to providing world-class dental care by experienced specialists with complete transparency, honesty, and affordable pricing.
+          Amritsar&apos;s leading super-specialty dental chain, dedicated to providing world-class dental care by experienced specialists with complete transparency, honesty, and affordable pricing.
         </p>
       </div>
       
@@ -76,6 +78,15 @@ export default function Aboutus() {
               <p className="text-[17px] md:text-[19px] font-normal text-[#6e6e73] leading-[1.5]">
                 Dr. Bikram, a passionate dentist and visionary entrepreneur, took Singh Dental Care to Shark Tank India with an ambitious goal—establishing 100 clinics in the next 5 years. His mission is to provide world-class dental treatment at affordable costs, offering multi-specialty care under one roof. With this vision, Singh Dental Care is set to transform oral healthcare accessibility across India.
               </p>
+              <div className="mt-8">
+                <Link
+                  href="/shark-tank"
+                  className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#006A7F] hover:bg-[#005466] text-white text-[16px] font-medium shadow-[0_4px_14px_rgba(0,106,127,0.25)] hover:shadow-[0_6px_20px_rgba(0,106,127,0.35)] transition-all duration-200 active:scale-[0.98] w-fit group"
+                >
+                  <span>Watch Shark Tank Pitch</span>
+                  <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>

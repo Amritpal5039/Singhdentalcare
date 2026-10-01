@@ -8,14 +8,17 @@ export default function BlogCTA() {
   };
 
   return (
-    <div className="flex flex-wrap justify-center gap-6">
+    <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
       <button 
         onClick={openModal}
-        className="px-10 py-5 bg-[#0071e3] text-white rounded-full font-bold text-[17px] hover:bg-[#0077ed] transition-all hover:scale-[1.02]"
+        className="px-8 sm:px-10 py-4 sm:py-5 bg-white text-[#006A7F] rounded-full font-bold text-[16px] sm:text-[17px] hover:bg-[#f0f7f8] shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-[1.02] cursor-pointer"
       >
         Book Appointment Now
       </button>
-      <Link href="/locations" className="px-10 py-5 bg-white/10 text-white rounded-full font-bold text-[17px] hover:bg-white/20 transition-all">
+      <Link 
+        href="/locations" 
+        className="px-8 sm:px-10 py-4 sm:py-5 bg-white/15 hover:bg-white/25 text-white border border-white/30 backdrop-blur-sm rounded-full font-bold text-[16px] sm:text-[17px] transition-all hover:scale-[1.02]"
+      >
         Find Our Clinics
       </Link>
     </div>

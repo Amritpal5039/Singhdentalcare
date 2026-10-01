@@ -67,6 +67,15 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/sharktank",
+        destination: "/shark-tank",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

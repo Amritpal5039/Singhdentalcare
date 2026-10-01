@@ -113,9 +113,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className="apple-container">
           {/* Breadcrumbs */}
           <nav className="flex items-center gap-2 text-sm text-[#86868b] mb-12 apple-body overflow-x-auto whitespace-nowrap pb-2">
-            <Link href="/" className="hover:text-[#0071e3] transition-colors">Home</Link>
+            <Link href="/" className="hover:text-[#006A7F] transition-colors">Home</Link>
             <ChevronRight className="w-3 h-3 shrink-0" />
-            <Link href="/blog" className="hover:text-[#0071e3] transition-colors">Journal</Link>
+            <Link href="/blog" className="hover:text-[#006A7F] transition-colors">Journal</Link>
             <ChevronRight className="w-3 h-3 shrink-0" />
             <span className="text-[#1d1d1f] font-medium truncate">{blog.title}</span>
           </nav>
@@ -175,7 +175,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
             {/* Rich Text Content */}
             <div 
-              className="prose prose-lg prose-gray max-w-none prose-p:leading-relaxed prose-p:mb-8 prose-p:text-[20px] prose-p:text-[#1d1d1f] prose-headings:text-[#1d1d1f] prose-headings:tracking-tight prose-headings:font-semibold prose-img:rounded-3xl prose-blockquote:border-[#0071e3] prose-blockquote:bg-[#f5f5f7] prose-blockquote:p-8 prose-blockquote:rounded-2xl prose-blockquote:not-italic prose-blockquote:text-[22px] prose-strong:text-[#1d1d1f] prose-a:text-[#0071e3] prose-a:no-underline hover:prose-a:underline"
+              className="prose prose-lg prose-gray max-w-none prose-p:leading-relaxed prose-p:mb-8 prose-p:text-[20px] prose-p:text-[#1d1d1f] prose-headings:text-[#1d1d1f] prose-headings:tracking-tight prose-headings:font-semibold prose-img:rounded-3xl prose-blockquote:border-[#006A7F] prose-blockquote:bg-[#f5f5f7] prose-blockquote:p-8 prose-blockquote:rounded-2xl prose-blockquote:not-italic prose-blockquote:text-[22px] prose-strong:text-[#1d1d1f] prose-a:text-[#006A7F] prose-a:no-underline hover:prose-a:underline"
               dangerouslySetInnerHTML={{ __html: contentHtml }} 
             />
 
@@ -190,10 +190,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       className="group border-b border-[#d2d2d7] last:border-b-0 pb-6 [&_summary::-webkit-details-marker]:hidden"
                     >
                       <summary className="flex justify-between items-center cursor-pointer list-none outline-none py-2 select-none">
-                        <h3 className="apple-title-md !mb-0 !text-[20px] font-semibold text-[#1d1d1f] group-hover:text-[#0071e3] transition-colors pr-6">
+                        <h3 className="apple-title-md !mb-0 !text-[20px] font-semibold text-[#1d1d1f] group-hover:text-[#006A7F] transition-colors pr-6">
                           {faq.question}
                         </h3>
-                        <span className="w-6 h-6 rounded-full bg-[#f5f5f7] flex items-center justify-center text-[#86868b] group-hover:bg-[#0071e3] group-hover:text-white transition-all duration-300">
+                        <span className="w-6 h-6 rounded-full bg-[#f5f5f7] flex items-center justify-center text-[#86868b] group-hover:bg-[#006A7F] group-hover:text-white transition-all duration-300">
                           <svg 
                             className="w-4 h-4 transform transition-transform duration-300 group-open:rotate-180" 
                             xmlns="http://www.w3.org/2000/svg" 
@@ -217,13 +217,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {/* Post Author / E-E-A-T Reviewer Footer */}
             <div className="mt-20 pt-12 border-t border-[#d2d2d7] space-y-6">
               <div className="bg-[#f5f5f7] p-8 md:p-10 rounded-[32px] md:rounded-[40px] flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-8 border border-[#e5e5ea]">
-                <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#0071e3] text-white flex items-center justify-center text-2xl md:text-3xl font-bold shrink-0">
+                <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#006A7F] text-white flex items-center justify-center text-2xl md:text-3xl font-bold shrink-0">
                   {authorName.replace(/^Dr\.?\s*/i, "").charAt(0) || "D"}
                 </div>
                 <div className="flex-1">
                   <div className="flex flex-wrap items-center gap-2 mb-1">
                     <h4 className="apple-title-md !mb-0 font-semibold text-[#1d1d1f]">{authorName}</h4>
-                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#0071e3]/10 text-[#0071e3]">
+                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#006A7F]/10 text-[#006A7F]">
                       {authorCredentials}
                     </span>
                   </div>

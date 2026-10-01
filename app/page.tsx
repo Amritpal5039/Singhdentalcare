@@ -212,7 +212,7 @@ const jsonLd = {
           "name": "Who is the best dentist in Amritsar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Singh Dental Care is widely recognized as the best dentist in Amritsar, offering super-specialty dental treatments. With over 10 years of experience, 3 state-of-the-art clinics across the city, and a team of 8 dedicated specialists, we have successfully treated over 50,000 patients."
+            "text": "Singh Dental Care is widely recognized as the best dentist in Amritsar, offering super-specialty dental treatments. With over 13 years of experience, 3 state-of-the-art clinics across the city, and a team of 8 dedicated specialists, we have successfully treated over 25,000 patients."
           }
         },
         {

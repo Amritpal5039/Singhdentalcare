@@ -63,7 +63,7 @@ function NietzscheLogo() {
   return (
     <img
       src="https://res.cloudinary.com/dkh75izoh/image/upload/v1777103371/with_less_space_krwfd4.png"
-      alt="Nietzsche"
+      alt="Best Dentist in Amritsar - Singh Dental Care"
       className="h-11 md:h-14 w-auto object-contain"
     />
   );

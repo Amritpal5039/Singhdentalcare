@@ -235,13 +235,13 @@
     "semantic_hash": ""
   },
   "app/blog/[slug]/page.tsx": {
-    "mtime": 1789821770.9931545,
-    "ast_hash": "232374b2d30336d69821269bc6b6dab1",
+    "mtime": 1790882538.5856497,
+    "ast_hash": "6d98daf14e90d2a794a5a73874cb72c1",
     "semantic_hash": ""
   },
   "app/blog/_components/BlogCTA.tsx": {
-    "mtime": 1778419862.8519793,
-    "ast_hash": "8e352ca86b8e45ad0ef253dcd9ad3562",
+    "mtime": 1790882451.5736475,
+    "ast_hash": "a8e337f50e7ef5caa9dda5bce553121f",
     "semantic_hash": ""
   },
   "app/blog/_components/ScheduleButton.tsx": {
@@ -250,13 +250,13 @@
     "semantic_hash": ""
   },
   "app/blog/page.tsx": {
-    "mtime": 1789821835.745961,
-    "ast_hash": "75aa31b8761dca09f981735d16f41f15",
+    "mtime": 1790882964.0834174,
+    "ast_hash": "d3e00f06eec33101dde3fa633abc3def",
     "semantic_hash": ""
   },
   "app/components/actualcomponent/Aboutus.tsx": {
-    "mtime": 1782998338.1954906,
-    "ast_hash": "548e485dbbc421b8fd354a1af2f47cea",
+    "mtime": 1790880693.032655,
+    "ast_hash": "e94287648f01e0cf3c15f1b00a2f6474",
     "semantic_hash": ""
   },
   "app/components/actualcomponent/AppointmentModal.tsx": {
@@ -275,8 +275,8 @@
     "semantic_hash": ""
   },
   "app/components/actualcomponent/Footer.tsx": {
-    "mtime": 1789646936.1220603,
-    "ast_hash": "b97bc9c2af7b875059272de97987e3fd",
+    "mtime": 1790880467.5746715,
+    "ast_hash": "988ca96e2f56ec05eaffed613d9191f8",
     "semantic_hash": ""
   },
   "app/components/actualcomponent/HereWeAre.tsx": {
@@ -300,8 +300,8 @@
     "semantic_hash": ""
   },
   "app/components/actualcomponent/Navlinks.tsx": {
-    "mtime": 1786183650.7582195,
-    "ast_hash": "8caf56fa829d2b4956bf35b518b35b23",
+    "mtime": 1790879242.048267,
+    "ast_hash": "9d0cde57084c6f3c9ec4b88b81f1953a",
     "semantic_hash": ""
   },
   "app/components/actualcomponent/OurTreatments.tsx": {
@@ -445,8 +445,8 @@
     "semantic_hash": ""
   },
   "app/page.tsx": {
-    "mtime": 1789633187.425308,
-    "ast_hash": "47949d550f99ae86fbf6044ec28725c5",
+    "mtime": 1790880323.9916182,
+    "ast_hash": "d6387eba6112a799cb1088d9eb8f4dd4",
     "semantic_hash": ""
   },
   "app/podcast/page.tsx": {
@@ -460,8 +460,8 @@
     "semantic_hash": ""
   },
   "app/sitemap.ts": {
-    "mtime": 1789821708.9781039,
-    "ast_hash": "ed4f88de58416418273c0de5d49dfe61",
+    "mtime": 1790772909.2077959,
+    "ast_hash": "f6aadba8764e8893b425b66681c72c92",
     "semantic_hash": ""
   },
   "components.json": {
@@ -475,8 +475,8 @@
     "semantic_hash": ""
   },
   "next.config.ts": {
-    "mtime": 1789452456.052776,
-    "ast_hash": "8e5324f8351eb4ed29695f50e44bc9f1",
+    "mtime": 1790772897.846367,
+    "ast_hash": "ac1406ece75f43a98ad87b4ecf78343b",
     "semantic_hash": ""
   },
   "package.json": {
@@ -832,6 +832,26 @@
   "app/feed.xml/route.ts": {
     "mtime": 1789821962.0212762,
     "ast_hash": "4216b7fa9d6320cf9935f5795999fc6c",
+    "semantic_hash": ""
+  },
+  "app/shark-tank/_components/SharkTankCTA.tsx": {
+    "mtime": 1790878826.811946,
+    "ast_hash": "e236ef1b1b57ecf28415adbb95b7a97e",
+    "semantic_hash": ""
+  },
+  "app/shark-tank/_components/SharkTankVideoPlayer.tsx": {
+    "mtime": 1790774746.851169,
+    "ast_hash": "b458a59f83622d3905a38a04bbb12d3b",
+    "semantic_hash": ""
+  },
+  "app/shark-tank/page.tsx": {
+    "mtime": 1790880196.2738447,
+    "ast_hash": "f4f7d5fd3a9aff6e7a37147d3194edbc",
+    "semantic_hash": ""
+  },
+  "app/components/actualcomponent/MediaMentions.tsx": {
+    "mtime": 1790878443.4321606,
+    "ast_hash": "f28ee666ffc12cfe182814844a61a815",
     "semantic_hash": ""
   }
 }

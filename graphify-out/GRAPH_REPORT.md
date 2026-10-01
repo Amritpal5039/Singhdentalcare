@@ -1,16 +1,16 @@
-# Graph Report - mainwebsite  (2026-09-19)
+# Graph Report - mainwebsite  (2026-10-02)
 
 ## Corpus Check
-- 154 files · ~133,913 words
+- 158 files · ~138,173 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 758 nodes · 968 edges · 87 communities (60 shown, 27 thin omitted)
+- 777 nodes · 988 edges · 87 communities (59 shown, 28 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8ebd9fb3`
+- Built from commit: `3113b888`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -82,6 +82,7 @@
 - [[_COMMUNITY_Community 76|Community 76]]
 - [[_COMMUNITY_Community 77|Community 77]]
 - [[_COMMUNITY_Community 78|Community 78]]
+- [[_COMMUNITY_Community 79|Community 79]]
 - [[_COMMUNITY_Community 80|Community 80]]
 - [[_COMMUNITY_Community 81|Community 81]]
 - [[_COMMUNITY_Community 82|Community 82]]
@@ -105,23 +106,23 @@
 ## Surprising Connections (you probably didn't know these)
 - `main()` --calls--> `getDbName()`  [INFERRED]
   scripts/create-it-admin.ts → app/lib/auth.ts
-- `DELETE()` --calls--> `connectDB()`  [EXTRACTED]
-  app/api/admin/membership-plans/[id]/route.ts → app/lib/db.ts
 - `PATCH()` --calls--> `connectDB()`  [EXTRACTED]
-  app/api/admin/membership-plans/[id]/route.ts → app/lib/db.ts
+  app/api/admin/hero/[id]/route.ts → app/lib/db.ts
+- `DELETE()` --calls--> `connectDB()`  [EXTRACTED]
+  app/api/admin/hero/[id]/route.ts → app/lib/db.ts
 - `GET()` --calls--> `connectDB()`  [EXTRACTED]
-  app/api/admin/membership-plans/route.ts → app/lib/db.ts
+  app/api/admin/hero/route.ts → app/lib/db.ts
 - `POST()` --calls--> `connectDB()`  [EXTRACTED]
-  app/api/admin/membership-plans/route.ts → app/lib/db.ts
+  app/api/admin/hero/route.ts → app/lib/db.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (87 total, 27 thin omitted)
+## Communities (87 total, 28 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.40
-Nodes (4): GET(), HeroItem, HeroItemSchema, IHeroItem
+Cohesion: 0.13
+Nodes (9): MEDIA_LOGOS, MediaLogo, MediaMentionsProps, SharkTankCTA(), SharkTankVideoPlayerProps, Window, YTEvent, YTPlayer (+1 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.05
@@ -136,24 +137,24 @@ Cohesion: 0.20
 Nodes (9): 1. 🧠 High-Level Mental Map (The Mindmap), 2. 🍌 The "Monkey Analogy": How to Understand It in 30 Seconds, 3. 🔄 Before vs. After Visual Comparison, 4. 🧭 Step-by-Step Lifecycle Flowchart, 5. 📂 File-by-File Blueprint (What changed & why), 6. 🏆 The Golden Rules for Your Memory, The Fix (The Live Digital Screen):, 🐵 The "Monkey Map": Next.js Dynamic Sitemap & Canonical Fix (+1 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.07
-Nodes (27): dependencies, axios, bcryptjs, class-variance-authority, cloudinary, clsx, jsonwebtoken, lucide-react (+19 more)
+Cohesion: 0.04
+Nodes (46): dependencies, axios, bcryptjs, class-variance-authority, cloudinary, clsx, jsonwebtoken, lucide-react (+38 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.08
 Nodes (24): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+16 more)
 
 ### Community 6 - "Community 6"
-Cohesion: 0.18
-Nodes (10): GET(), POST(), slugify(), GET(), GET(), Blog, BlogSchema, IBlog (+2 more)
+Cohesion: 0.16
+Nodes (15): DELETE(), PATCH(), GET(), POST(), DELETE(), GET(), PUT(), GET() (+7 more)
 
 ### Community 7 - "Community 7"
 Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 8 - "Community 8"
-Cohesion: 0.10
-Nodes (19): devDependencies, eslint, eslint-config-next, tailwindcss, @tailwindcss/postcss, @types/bcryptjs, @types/jsonwebtoken, @types/node (+11 more)
+Cohesion: 0.21
+Nodes (8): DELETE(), PATCH(), GET(), POST(), GET(), IMembershipPlan, MembershipPlan, MembershipPlanSchema
 
 ### Community 9 - "Community 9"
 Cohesion: 0.10
@@ -164,7 +165,7 @@ Cohesion: 0.12
 Nodes (9): COUNTRIES, TREATMENTS, NAV_COLUMNS, NavColumn, NavItem, Navbar(), NavLinks, metadata (+1 more)
 
 ### Community 11 - "Community 11"
-Cohesion: 0.24
+Cohesion: 0.22
 Nodes (13): mobileMenuStructure, Ourservices, plainLinks, NavigationMenu(), NavigationMenuContent(), NavigationMenuIndicator(), NavigationMenuItem(), NavigationMenuLink() (+5 more)
 
 ### Community 12 - "Community 12"
@@ -244,48 +245,40 @@ Cohesion: 0.24
 Nodes (7): DELETE(), getYouTubeId(), PATCH(), GET(), getYouTubeId(), POST(), TestimonialSchema
 
 ### Community 60 - "Community 60"
-Cohesion: 0.10
-Nodes (21): DELETE(), GET(), PUT(), slugify(), GET(), POST(), slugify(), GET() (+13 more)
+Cohesion: 0.14
+Nodes (15): DELETE(), GET(), PUT(), slugify(), GET(), POST(), slugify(), GET() (+7 more)
 
 ### Community 61 - "Community 61"
-Cohesion: 0.15
-Nodes (17): DELETE(), PATCH(), GET(), DELETE(), PATCH(), GET(), POST(), PUT() (+9 more)
+Cohesion: 0.14
+Nodes (14): DELETE(), GET(), PUT(), slugify(), GET(), POST(), slugify(), GET() (+6 more)
 
 ### Community 62 - "Community 62"
-Cohesion: 0.21
-Nodes (8): DELETE(), PATCH(), GET(), POST(), GET(), IMembershipPlan, MembershipPlan, MembershipPlanSchema
+Cohesion: 0.11
+Nodes (7): auth, db, dbName, getDB(), getDbName(), MONGODB_URI, main()
 
 ### Community 63 - "Community 63"
-Cohesion: 0.13
-Nodes (14): GET(), POST(), DELETE(), GET(), PUT(), GET(), POST(), IJob (+6 more)
+Cohesion: 0.15
+Nodes (12): GET(), POST(), DELETE(), GET(), PUT(), IJob, IJobQuestion, Job (+4 more)
 
 ### Community 64 - "Community 64"
 Cohesion: 0.24
 Nodes (7): DELETE(), getYouTubeId(), PATCH(), GET(), getYouTubeId(), POST(), PodcastSchema
 
 ### Community 65 - "Community 65"
-Cohesion: 0.06
-Nodes (28): AI SEO by Content Type, Blog Content, Comparison / Alternative Pages, Documentation / Help Content, Local Business / Ecom (Google emphasis), SaaS Product Pages, 1. Suganthan's free web tool (recommended for most sites), 2. WordPress plugin (pending wp.org approval) (+20 more)
+Cohesion: 0.15
+Nodes (13): 1. Suganthan's free web tool (recommended for most sites), 2. WordPress plugin (pending wp.org approval), 3. By hand, A minimal concept file, Honest framing, Hosting & discovery, How to ship one, Open Knowledge Format (OKF) (+5 more)
 
 ### Community 66 - "Community 66"
 Cohesion: 0.08
 Nodes (24): 1. Enhanced BlogPosting & MedicalWebPage Schema, 1. Fix Canonical Domain Everywhere, 1. Restore SSR in Navbar, 1. Shift from Pure Generic to Local + Transactional Intent, 1. The 308 Permanent Canonical Redirect Loop (Critical Severity), 2. Fix Blog Index Metadata, 2. Make Sitemap Dynamic, 2. Stale / Frozen Sitemap: 7 Out of 9 Blogs Are Invisible to Google (+16 more)
 
 ### Community 67 - "Community 67"
-Cohesion: 0.08
-Nodes (24): AEO and GEO Content Patterns, Answer Engine Optimization (AEO) Patterns, Authoritative Claim Block, Business/Marketing Content, Comparison Table Block, Contents, Definition Block, Domain-Specific GEO Tactics (+16 more)
-
-### Community 68 - "Community 68"
-Cohesion: 0.17
-Nodes (5): auth, db, dbName, getDB(), MONGODB_URI
-
-### Community 69 - "Community 69"
-Cohesion: 0.22
-Nodes (4): metadata, Aboutus(), Dentist, MeetTheDentistsProps
+Cohesion: 0.05
+Nodes (39): AEO and GEO Content Patterns, Answer Engine Optimization (AEO) Patterns, Authoritative Claim Block, Business/Marketing Content, Comparison Table Block, Contents, Definition Block, Domain-Specific GEO Tactics (+31 more)
 
 ### Community 70 - "Community 70"
-Cohesion: 0.15
-Nodes (12): DELETE(), GET(), PUT(), GET(), POST(), ScheduleButton(), BlogPostPage(), generateMetadata() (+4 more)
+Cohesion: 0.24
+Nodes (7): ScheduleButton(), BlogPostPage(), generateMetadata(), generateStaticParams(), Doctor, DoctorSchema, IDoctor
 
 ### Community 71 - "Community 71"
 Cohesion: 0.25
@@ -300,32 +293,40 @@ Cohesion: 0.29
 Nodes (6): Cosmetic Dentistry (Teeth Whitening), Dental Implants, General Consultations, Orthodontics (Braces & Clear Aligners), Pricing & Treatments — Singh Dental Care, Root Canal Therapy (RCT)
 
 ### Community 77 - "Community 77"
-Cohesion: 0.47
-Nodes (4): BlogCTA(), BlogListingPage(), getBlogs(), metadata
+Cohesion: 0.36
+Nodes (7): BlogCTA(), BlogListingPage(), formatDate(), getAuthorInitials(), getBlogs(), getReadingTime(), metadata
+
+### Community 79 - "Community 79"
+Cohesion: 0.19
+Nodes (9): DELETE(), PATCH(), GET(), POST(), PUT(), GET(), HeroItem, HeroItemSchema (+1 more)
 
 ### Community 80 - "Community 80"
 Cohesion: 0.40
 Nodes (4): basePath, fs, pages, path
 
+### Community 85 - "Community 85"
+Cohesion: 0.36
+Nodes (6): DiseaseCTA(), DiseaseCTAProps, DiseasePage(), generateMetadata(), generateStaticParams(), getDiseaseMetaDescription()
+
 ## Knowledge Gaps
-- **369 isolated node(s):** `DoctorOption`, `BlogsManagerProps`, `Job`, `Application`, `DashboardNavProps` (+364 more)
+- **377 isolated node(s):** `DoctorOption`, `BlogsManagerProps`, `Job`, `Application`, `DashboardNavProps` (+372 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **27 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `connectDB()` connect `Community 61` to `Community 64`, `Community 0`, `Community 6`, `Community 70`, `Community 72`, `Community 77`, `Community 55`, `Community 60`, `Community 62`, `Community 63`?**
-  _High betweenness centrality (0.052) - this node is a cross-community bridge._
-- **Why does `AI SEO` connect `Community 43` to `Community 65`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+- **Why does `connectDB()` connect `Community 6` to `Community 64`, `Community 70`, `Community 8`, `Community 72`, `Community 77`, `Community 79`, `Community 85`, `Community 55`, `Community 60`, `Community 61`, `Community 63`?**
+  _High betweenness centrality (0.051) - this node is a cross-community bridge._
+- **Why does `AI SEO` connect `Community 43` to `Community 67`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **What connects `DoctorOption`, `BlogsManagerProps`, `Job` to the rest of the system?**
-  _369 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _377 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Community 0` be split into smaller, more focused modules?**
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
   _Cohesion score 0.05117845117845118 - nodes in this community are weakly interconnected._
 - **Should `Community 4` be split into smaller, more focused modules?**
-  _Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**
   _Cohesion score 0.08 - nodes in this community are weakly interconnected._
-- **Should `Community 7` be split into smaller, more focused modules?**
-  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._

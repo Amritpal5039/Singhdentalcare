@@ -6,11 +6,9 @@ import Link from "next/link";
 // Single static import — all exports share one chunk, not 6 separate dynamic tasks
 import {
   NavigationMenu,
-  NavigationMenuContent,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
-  NavigationMenuTrigger,
 } from "@/app/components/ui/navigation-menu";
 
 const Ourservices = [
@@ -48,6 +46,7 @@ const Ourservices = [
 
 const plainLinks = [
   { label: "Our Experts", href: "/expert" },
+  { label: "Shark Tank", href: "/shark-tank" },
   { label: "Our Locations", href: "/locations" },
   { label: "Blog", href: "/blog" },
   { label: "Culture", href: "/sdc-league" },
@@ -77,9 +76,10 @@ export default function NavLinks() {
       document.body.style.overflow = "hidden";
     } else {
       document.body.style.overflow = "";
-      setServicesExpanded(false); // Reset dropdown when sidebar closes
     }
-    return () => { document.body.style.overflow = ""; };
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, [sidebarOpen]);
 
   return (

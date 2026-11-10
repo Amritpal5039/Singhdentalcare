@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ShieldCheck, Users, Building } from "lucide-react";
+import { ShieldCheck, Users, Building, Play } from "lucide-react";
 import SharkTankVideoPlayer from "./_components/SharkTankVideoPlayer";
 import SharkTankCTA from "./_components/SharkTankCTA";
 import MediaMentions from "../components/actualcomponent/MediaMentions";
@@ -224,12 +224,21 @@ export default function SharkTankPage() {
             </h1>
 
             <p className="apple-subtitle text-[#6e6e73] leading-relaxed">
-              Dr. Bikramjeet Singh took our patient-first dental care model to national television — presenting our mission to establish 100 multi-specialty dental clinics across India.
+              Dr. Bikramjeet took our Patient-First Dental care model to National Television — presenting our mission to establish 100 multi-specialty Dental Clinics across India. Moreover, he is the First ever dentist to pitch on Shark Tank India.
             </p>
           </div>
 
           {/* Dedicated Video Section at Top (Autoplays with audio when visible) */}
           <div className="mb-8">
+            <div className="text-center mb-4 sm:mb-6">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006A7F]/10 border border-[#006A7F]/20 text-[#006A7F] text-xs sm:text-sm font-semibold tracking-wide uppercase">
+                <Play className="w-3.5 h-3.5 fill-[#006A7F]" />
+                <span>Watch our complete Shark Tank India pitch directly below</span>
+              </span>
+              <p className="text-sm sm:text-base font-medium text-[#1d1d1f] mt-2.5">
+                Watch our complete Shark Tank India pitch directly below
+              </p>
+            </div>
             <SharkTankVideoPlayer
               videoId="T1rZerWIdW0"
               title="Singh Dental Care - Shark Tank India Season 4 Pitch"
@@ -269,17 +278,17 @@ export default function SharkTankPage() {
                   National Television Stage
                 </span>
                 <h3 className="apple-title-lg mb-4 text-[#1d1d1f]">
-                  A Mission for Affordable, World-Class Dentistry
+                  A Mission for World-Class Dentistry
                 </h3>
                 <p className="apple-body text-[#515154] leading-relaxed mb-6">
-                  Appearing on Shark Tank India Season 4 (Episode 42), Dr. Bikramjeet Singh pitched Singh Dental Care&apos;s pioneering model: moving beyond individual single-dentist clinics to a collaborative team of super-specialists under one roof.
+                  Appearing on Shark Tank India Season 4 (Episode 42), Dr. Bikramjeet pitched Singh Dental Care&apos;s pioneering model: moving beyond individual single-dentist clinics to a collaborative team of super-specialists under one roof.
                 </p>
               </div>
 
               <div className="relative w-full aspect-[16/10] rounded-[24px] overflow-hidden shadow-md mt-4">
                 <Image
                   src={drBikramPitchImage}
-                  alt="Dr. Bikramjeet Singh pitching on Shark Tank India"
+                  alt="Dr. Bikramjeet pitching on Shark Tank India"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 1024px) 100vw, 60vw"
@@ -308,11 +317,11 @@ export default function SharkTankPage() {
               <div className="grid grid-cols-2 gap-4 flex-1">
                 <div className="bg-[#f5f5f7] rounded-[28px] p-6 flex flex-col justify-center border border-[#d2d2d7]/20">
                   <div className="text-2xl sm:text-3xl font-bold text-[#006A7F] mb-1">
-                    ₹1 Crore
+                    Our Mission
                   </div>
-                  <div className="text-xs uppercase tracking-wider text-[#6e6e73] font-medium">
+                  {/* <div className="text-xs uppercase tracking-wider text-[#6e6e73] font-medium">
                     The Ask for 5% Equity
-                  </div>
+                  </div> */}
                 </div>
 
                 <div className="bg-[#f5f5f7] rounded-[28px] p-6 flex flex-col justify-center border border-[#d2d2d7]/20">
@@ -338,7 +347,7 @@ export default function SharkTankPage() {
                     100%
                   </div>
                   <div className="text-xs uppercase tracking-wider text-white/80 font-medium">
-                    Transparent Pricing
+                    Honest & Transparent Pricing
                   </div>
                 </div>
               </div>

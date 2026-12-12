@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Singh Dental Care | Dental Treatment in India for International Patients</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6faf9;--surf:#fff;--ink:#12292e;--mute:#4d656a;--teal:#0b4f5c;--teal2:#0e6a7a;--gold:#f2a900;--goldink:#3a2a00;--line:#d6e4e3;--soft:#e6f1f0;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a1d;--surf:#122529;--ink:#e8f2f1;--mute:#9ab5b8;--teal:#7fd0dc;--teal2:#a6e2ea;--line:#24403f;--soft:#163034;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1a1d;--surf:#122529;--ink:#e8f2f1;--mute:#9ab5b8;--teal:#7fd0dc;--teal2:#a6e2ea;--line:#24403f;--soft:#163034;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,-apple-system,Segoe UI,sans-serif}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,7vw,4rem)}h2{font-size:clamp(1.8rem,4.5vw,2.6rem)}h3{font-size:1.3rem}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.alt{background:var(--soft)}
+.btn{display:inline-block;background:var(--gold);color:var(--goldink);font-weight:700;padding:15px 26px;border-radius:999px;text-decoration:none;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .w{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:1.25rem;color:var(--teal);text-decoration:none}
+.bar .btn{padding:9px 18px;font-size:.92rem}
+/* hero */
+.hero{background:var(--teal);color:#f1fafa;padding:56px 0 64px}
+:root[data-theme="dark"] .hero,:root:not([data-theme="light"]) .hero{}
+.hero .w{display:grid;gap:36px;grid-template-columns:1fr}
+.hero p{font-size:1.15rem;color:#cfe7ea}
+.hero .btn.ghost{color:#f1fafa;border-color:#f1fafa}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 20px}
+.tick{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem;color:#cfe7ea;padding:0;list-style:none;margin:0}
+.tick li::before{content:"✓ ";color:var(--gold);font-weight:700}
+.cmp{background:var(--surf);color:var(--ink);border-radius:18px;padding:24px;align-self:start}
+.cmp h3{font-size:1.15rem;margin-bottom:14px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:.95rem;margin-bottom:12px}
+.row b{font-variant-numeric:tabular-nums}
+.track{grid-column:1/-1;height:10px;border-radius:6px;background:var(--soft);overflow:hidden}
+.track i{display:block;height:100%;background:#b9c8c8;border-radius:6px}
+.track i.in{background:var(--gold)}
+.fine{font-size:.8rem;color:var(--mute);margin:10px 0 0}
+@media(min-width:860px){.hero .w{grid-template-columns:1.2fr .8fr;align-items:center}}
+/* grids */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin-bottom:.3em}.card p{margin:0;color:var(--mute);font-size:.96rem}
+.worry{border-left:4px solid var(--gold);padding-left:16px}
+/* calculator */
+.calc{display:grid;gap:18px;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+select,input,textarea{width:100%;font:inherit;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.res{grid-column:1/-1;background:var(--teal);color:#f1fafa;border-radius:12px;padding:18px 20px}
+.res strong{font-family:"DM Serif Display",Georgia,serif;font-size:2.2rem;color:var(--gold);font-weight:400}
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--bg);display:grid;place-items:center;font-weight:700}
+.steps h3{margin:0 0 .15em;font-size:1.15rem}.steps p{margin:0;color:var(--mute)}
+/* doctors */
+.doc .av{width:64px;height:64px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-family:"DM Serif Display",Georgia,serif;font-size:1.4rem;color:var(--teal);margin-bottom:12px}
+.q{font-family:"DM Serif Display",Georgia,serif;font-size:1.2rem;line-height:1.35;margin:0 0 14px}
+.who{font-size:.9rem;color:var(--mute)}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:36px}
+.stats div{border-top:3px solid var(--gold);padding-top:8px}
+.stats b{display:block;font-family:"DM Serif Display",Georgia,serif;font-size:2rem;font-weight:400;color:var(--teal)}
+details{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0;color:var(--mute)}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;background:var(--soft);color:var(--teal);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.alt .tag{background:var(--bg)}
+.plan{display:grid;gap:10px;margin-top:28px}
+.plan div{display:grid;grid-template-columns:110px 1fr;gap:14px;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.plan b{color:var(--teal)}
+.plan span{color:var(--mute);font-size:.95rem}
+/* form */
+.final{background:var(--teal);color:#f1fafa}
+.final p{color:#cfe7ea}
+.form{background:var(--surf);color:var(--ink);border-radius:18px;padding:24px;display:grid;gap:14px}
+.final .w{display:grid;gap:32px}
+@media(min-width:860px){.final .w{grid-template-columns:1fr 1fr;align-items:start}}
+.ok{display:none;background:var(--soft);padding:14px;border-radius:10px;font-weight:500}
+footer{padding:28px 0 90px;font-size:.85rem;color:var(--mute)}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);z-index:30;display:flex;gap:10px}
+.sticky .btn{flex:1;text-align:center;padding:13px 10px}
+@media(min-width:860px){.sticky{display:none}footer{padding-bottom:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="w">
+<a class="logo" href="#top">Singh Dental Care</a>
+<a class="btn" href="#book">Get my free plan</a>
+</div></header>
+
+<main id="top">
+<!-- TOP OF FUNNEL: the patient’s need -->
+<div class="hero"><div class="w">
+<div>
+<h1>The dental work you need, at a price you can afford, in one trip.</h1>
+<p><strong>Honest. Transparent. Affordable. World-class.</strong> Implants, veneers, crowns and full-mouth rehabilitation by specialists, for patients from the UK, USA, Canada, Australia, the Middle East and Africa. Get a written treatment plan and fixed quote before you book a single flight.</p>
+<div class="cta-row">
+<a class="btn" href="#book">Get my free treatment plan</a>
+<a class="btn ghost" href="#calc">See how much I’ll save</a>
+</div>
+<ul class="tick"><li>Fixed quote in writing</li><li>Airport pickup included</li><li>Amritsar sightseeing arranged</li><li>Rated 4.9/5 on 500+ Google reviews</li></ul>
+</div>
+<aside class="cmp" aria-label="Sample price comparison">
+<h3>Single dental implant with crown</h3>
+<div class="row"><span>United States</span><b>$3,500</b><div class="track"><i style="width:100%"></i></div></div>
+<div class="row"><span>United Kingdom</span><b>$2,800</b><div class="track"><i style="width:80%"></i></div></div>
+<div class="row"><span>Singh Dental Care</span><b>$600</b><div class="track"><i class="in" style="width:17%"></i></div></div>
+<p class="fine">Typical estimates for comparison only. Your exact quote depends on your X-rays and plan.</p>
+</aside>
+</div></div>
+
+<section><div class="w">
+<h2>You’ve probably been told one of these.</h2>
+<div class="grid">
+<div class="card worry"><h3>“That’s $20,000.”</h3><p>You were quoted a price that makes you delay treatment, while the problem gets worse and costs more.</p></div>
+<div class="card worry"><h3>“Wait 6 months.”</h3><p>Public waiting lists and busy clinics at home leave you in pain or hiding your smile.</p></div>
+<div class="card worry"><h3>“Is it safe abroad?”</h3><p>Fair question. You need clear hygiene standards, qualified specialists and a warranty you can rely on.</p></div>
+<div class="card worry"><h3>“What if something goes wrong?”</h3><p>You want a plan for aftercare once you’re back home, not just a good first week.</p></div>
+</div>
+<p style="margin-top:24px"><strong>We built our international patient programme around these four worries.</strong> Treatment is planned remotely, completed in a short stay, and followed up after you fly home.</p>
+</div></section>
+
+<section class="alt" id="calc"><div class="w">
+<h2>Work out your saving in 10 seconds</h2>
+<p>Choose a treatment and where you live. We’ll show a typical estimate. Your personal quote is free.</p>
+<div class="calc">
+<div><label for="t">Treatment</label><select id="t"></select></div>
+<div><label for="c">Where do you live?</label><select id="c"></select></div>
+<div><label for="n">How many?</label><input id="n" type="number" min="1" max="32" value="1" inputmode="numeric"></div>
+<div class="res" aria-live="polite"><div id="o"></div><a class="btn" style="margin-top:12px" href="#book">Get an exact quote</a></div>
+</div>
+<p class="fine">Estimates in USD, based on typical private clinic prices. Final fees are confirmed after assessment.</p>
+</div></section>
+
+<section><div class="w">
+<h2>Treatments our international patients choose</h2>
+<div class="grid">
+<div class="card"><h3>Dental implants</h3><p>Natural-looking implants that restore both function and looks, with long-lasting results.</p></div>
+<div class="card"><h3>Cosmetic dentistry</h3><p>Teeth whitening, veneers and full smile makeovers designed around your face.</p></div>
+<div class="card"><h3>Prosthodontics</h3><p>Custom crowns, bridges and dentures that look natural and feel comfortable.</p></div>
+<div class="card"><h3>Root canal therapy</h3><p>Relieve pain and save your natural tooth with precise, modern treatment.</p></div>
+<div class="card"><h3>Orthodontics</h3><p>Traditional braces and clear aligners to straighten your teeth.</p></div>
+<div class="card"><h3>Gum treatments</h3><p>Specialist periodontal care to prevent, treat and manage gum disease.</p></div>
+<div class="card"><h3>Oral and maxillofacial surgery</h3><p>Wisdom tooth removal and corrective jaw surgery by a surgeon.</p></div>
+<div class="card"><h3>Pediatric dentistry</h3><p>Gentle, stress-free care for children travelling with you.</p></div>
+</div>
+</div></section>
+
+<!-- MIDDLE OF FUNNEL: trust, experts, proof -->
+<section class="alt"><div class="w">
+<h2>Meet the specialists treating you</h2>
+<p>8 specialities, 8 experts. Every treatment is handled by a dedicated specialist, and your plan is reviewed by one before it reaches you.</p>
+<div class="grid">
+<div class="card doc"><div class="av">DB</div><h3>Dr. Bikram</h3><p>BDS and Fellowship in Implantology. Chief Dental Surgeon and Implantologist with 14 years of experience.</p></div>
+<div class="card doc"><div class="av">GA</div><h3>Dr. Gagandeep Singh Arora</h3><p>MDS, Oral and Maxillofacial Surgeon.</p></div>
+<div class="card doc"><div class="av">SA</div><h3>Dr. Sahiba</h3><p>MDS, Prosthodontics. Crowns, bridges and smile rehabilitation.</p></div>
+<div class="card doc"><div class="av">DS</div><h3>Dr. Deepali Sandhu</h3><p>MDS, Endodontist. Root canal treatment.</p></div>
+<div class="card doc"><div class="av">SS</div><h3>Dr. Sameer Saini</h3><p>MDS, Orthodontics. Braces and clear aligners.</p></div>
+<div class="card doc"><div class="av">NK</div><h3>Dr. Navneet Kaur</h3><p>MDS, Pedodontist. Children’s dentistry.</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Why patients trust us with their smile</h2>
+<p>Amritsar’s leading super-specialty dental chain, with three clinics across the city. Founder Dr. Bikram took Singh Dental Care to Shark Tank India with a goal of 100 clinics in 5 years, built on affordable world-class care under one roof.</p>
+<div class="stats">
+<div><b>25,000+</b>happy patients</div>
+<div><b>1 lakh+</b>successful treatments</div>
+<div><b>4.9 / 5</b>on 500+ Google reviews</div>
+<div><b>13+ yrs</b>of clinical excellence</div>
+</div>
+<div class="grid">
+<div class="card"><p class="q">“I was quoted £14,000 at home. Here I paid a third, and the result is better than I expected.”</p><div class="who">[Patient name], United Kingdom<br>Full-arch implants</div></div>
+<div class="card"><p class="q">“They explained every step before I flew. No surprises on the bill, and the team looked after me.”</p><div class="who">[Patient name], Canada<br>Veneers</div></div>
+<div class="card"><p class="q">“I’d put off my implants for years. Two short visits and I’m eating normally again.”</p><div class="who">[Patient name], Australia<br>Dental implants</div></div>
+</div>
+<p style="margin-top:18px"><a class="btn ghost" href="https://maps.app.goo.gl/JTmZ62QsTwWWFYYK9" target="_blank" rel="noopener">Read our Google reviews</a></p>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>How your treatment trip works</h2>
+<ol class="steps">
+<li><div><h3>Send us your details</h3><p>Share your concerns and a recent X-ray or photos. It takes 5 minutes.</p></div></li>
+<li><div><h3>Receive your written plan</h3><p>Within 48 hours you get a diagnosis, treatment options, fixed price and travel timeline.</p></div></li>
+<li><div><h3>Book with a small deposit</h3><p>We help with your visit dates, hotel and airport pickup.</p></div></li>
+<li><div><h3>Treatment in a short stay</h3><p>Most plans take 3 to 10 days. You’ll know the schedule before you arrive.</p></div></li>
+<li><div><h3>Aftercare back home</h3><p>Video check-ins, a written warranty, and support if you have questions.</p></div></li>
+</ol>
+</div></section>
+
+<section id="amritsar"><div class="w">
+<h2>Get treated, then enjoy Amritsar</h2>
+<p>Many of our patients combine treatment with a few days in one of India’s most welcoming cities. Your coordinator schedules sightseeing around your appointments, so you rest when you need to and explore when you feel ready.</p>
+<div class="grid">
+<div class="card"><span class="tag">Easy on recovery</span><h3>Golden Temple (Harmandir Sahib)</h3><p>Peaceful, free to enter, and open day and night. Visit at sunrise or after dark. The community kitchen serves free vegetarian meals to thousands every day.</p></div>
+<div class="card"><span class="tag">Easy on recovery</span><h3>Jallianwala Bagh and Partition Museum</h3><p>Two of the city’s most moving historical sites, both close to the temple and good for slow, shaded walks.</p></div>
+<div class="card"><span class="tag">Evening outing</span><h3>Wagah Border ceremony</h3><p>The daily flag-lowering parade at sunset, about an hour from the city. Loud, colourful and unforgettable. We arrange the car.</p></div>
+<div class="card"><span class="tag">Half-day</span><h3>Gobindgarh Fort</h3><p>A restored fort with museums, live shows and Punjabi cultural performances.</p></div>
+<div class="card"><span class="tag">Shopping</span><h3>Hall Bazaar and Katra Jaimal Singh</h3><p>Phulkari embroidery, Punjabi juttis, spices and dry fruits. A great place to buy gifts for home.</p></div>
+<div class="card"><span class="tag">Food</span><h3>Amritsari kulcha, lassi and more</h3><p>The city is famous for its food. After surgery we’ll tell you what to eat and what to avoid for a few days, such as very hot, hard or chewy food.</p></div>
+</div>
+<h3 style="margin-top:36px">A sample 7-day trip: crowns, root canal or veneers</h3>
+<div class="plan">
+<div><b>Day 1</b><span>Airport pickup, hotel check-in, rest. Evening walk at the Golden Temple.</span></div>
+<div><b>Day 2</b><span>Consultation, scans and your final plan. Afternoon free for Hall Bazaar.</span></div>
+<div><b>Days 3 to 4</b><span>Main treatment in the morning. Relaxed afternoons: museum, hotel or spa.</span></div>
+<div><b>Day 5</b><span>Free day: Jallianwala Bagh, Partition Museum or Gobindgarh Fort.</span></div>
+<div><b>Day 6</b><span>Final fitting and check-up. Wagah Border ceremony in the evening.</span></div>
+<div><b>Day 7</b><span>Last shopping, written warranty, airport drop.</span></div>
+</div>
+<p class="fine">Implant and full-arch plans often need longer stays or two visits, so your coordinator will adapt the itinerary. We always confirm with your dentist what activities are safe each day. Edit these details to match your own partner hotels and tours.</p>
+<p style="margin-top:14px"><a class="btn" href="#book">Plan my treatment and trip</a></p>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>Questions patients ask us</h2>
+<details><summary>Is dental treatment in India safe?</summary><p>Safety depends on the clinic. We follow strict sterilisation protocols and use quality implants and materials. Ask us for our certifications and we’ll share them.</p></details>
+<details><summary>Why is it so much cheaper?</summary><p>Lower clinic running costs, lab fees and salaries. The materials and training are comparable. Savings come from the cost of living, not from cutting corners.</p></details>
+<details><summary>How long do I need to stay?</summary><p>A crown or root canal takes 2 to 4 days. Implants usually need two visits a few months apart. Full-arch plans can often be started in one 7 to 10 day trip. We confirm your timeline in your plan.</p></details>
+<details><summary>What if there’s a problem after I go home?</summary><p>You’ll have a written warranty and a coordinator to message. We arrange follow-up with a dentist near you where needed.</p></details>
+<details><summary>Can I go sightseeing during my treatment?</summary><p>Yes. Most patients visit the Golden Temple, local markets and the Wagah Border between appointments. We plan lighter days after procedures and confirm with your dentist what’s safe.</p></details>
+<details><summary>Can you help with travel and hotels?</summary><p>Yes. We arrange airport pickup, nearby partner hotels and local transport, and can help with your medical visa letter.</p></details>
+<details><summary>How do I pay?</summary><p>A small deposit secures your dates. The balance is paid at the clinic. We accept cards, bank transfer and cash. [Edit to match your policy.]</p></details>
+</div></section>
+
+<!-- BOTTOM OF FUNNEL: convert -->
+<section class="final" id="book"><div class="w">
+<div>
+<h2>Get your free treatment plan and fixed quote</h2>
+<p>Tell us what you need. A specialist reviews your case and replies within 48 hours with options, prices and a travel timeline. No obligation.</p>
+<ul class="tick"><li>Free, no obligation</li><li>Reply within 48 hours</li><li>Your details stay private</li></ul>
+<p style="margin-top:18px">Prefer to talk? <a href="https://wa.me/919056190567" style="color:var(--gold);font-weight:700">WhatsApp</a> · <a href="tel:+919056190567" style="color:var(--gold);font-weight:700">+91 90561 90567</a> · <a href="mailto:it@singhdentalcare.in" style="color:var(--gold);font-weight:700">Email us</a></p>
+</div>
+<form class="form" id="f" novalidate>
+<div><label for="nm">Full name</label><input id="nm" required autocomplete="name"></div>
+<div><label for="em">Email or WhatsApp number</label><input id="em" required autocomplete="email"></div>
+<div><label for="co">Country</label><input id="co" required autocomplete="country-name"></div>
+<div><label for="tr">What treatment do you need?</label><select id="tr"></select></div>
+<div><label for="ms">Anything we should know? (optional)</label><textarea id="ms" rows="3"></textarea></div>
+<button class="btn" type="submit">Send and get my free plan</button>
+<div class="ok" id="ok" role="status">Thank you. A WhatsApp message with your details has opened. Press send and our coordinator will reply within 48 hours. You can also attach your X-ray there.</div>
+</form>
+</div></section>
+<section id="clinics"><div class="w">
+<h2>Visit us in Amritsar</h2>
+<p>Three clinics across the city. Your coordinator tells you which branch suits your treatment.</p>
+<div class="grid">
+<div class="card"><h3>100 Feet Branch</h3><p>279, Main, 100 Feet Rd, East Mohan Nagar, Amritsar, Punjab<br><b>Mon to Sun, 10 AM to 8 PM</b></p></div>
+<div class="card"><h3>Circular Road Branch</h3><p>5 AB, First floor, Circular Rd, opposite Print &amp; Gift Gallery, near Gupta Hospital, Beauty Avenue, Amritsar<br><b>Mon to Sat, 10 AM to 7 PM</b></p></div>
+<div class="card"><h3>Khalsa College Branch</h3><p>48, Dasmesh Avenue, Main GT Road, Khalsa College Rd, opposite Gate no 2, Amritsar 143001<br><b>Mon to Sun, 10 AM to 7 PM</b></p></div>
+</div>
+<p style="margin-top:18px"><a class="btn ghost" href="tel:+919056190567">Call +91 90561 90567</a></p>
+</div></section>
+</main>
+
+<footer><div class="w">© 2026 Singh Dental Care, Amritsar, Punjab. Prices shown are estimates. Treatment outcomes vary by patient. Email: it@singhdentalcare.in</div></footer>
+
+<div class="sticky"><a class="btn" href="#book">Free treatment plan</a><a class="btn ghost" href="https://wa.me/919056190567">WhatsApp</a></div>
+
+<script>
+// Typical private-clinic prices per unit (USD). Illustrative estimates.
+var T={"Dental implant with crown":{US:3500,UK:2800,CA:3200,AU:3600,AE:3000,India:600},
+"Porcelain veneer (per tooth)":{US:1500,UK:900,CA:1200,AU:1100,AE:900,India:250},
+"Zirconia crown (per tooth)":{US:1300,UK:800,CA:1100,AU:1100,AE:700,India:200},
+"Root canal treatment":{US:1100,UK:600,CA:900,AU:900,AE:500,India:150},
+"All-on-4 (one arch)":{US:15000,UK:12000,CA:13000,AU:14000,AE:11000,India:4500}};
+var C={US:"United States",UK:"United Kingdom",CA:"Canada",AU:"Australia",AE:"UAE and Middle East"};
+var t=document.getElementById("t"),c=document.getElementById("c"),n=document.getElementById("n"),o=document.getElementById("o"),tr=document.getElementById("tr");
+Object.keys(T).forEach(function(k){t.add(new Option(k,k));tr.add(new Option(k,k))});
+tr.add(new Option("Not sure, I need advice","Not sure"));
+Object.keys(C).forEach(function(k){c.add(new Option(C[k],k))});
+function fmt(x){return "$"+Math.round(x).toLocaleString("en-US")}
+function calc(){var q=Math.max(1,Math.min(32,parseInt(n.value)||1)),p=T[t.value],h=p[c.value]*q,s=p.India*q;
+o.innerHTML="Typical price in "+C[c.value]+": <b>"+fmt(h)+"</b><br>At Singh Dental Care: <b>"+fmt(s)+"</b><br>You could save<br><strong>"+fmt(h-s)+"</strong> ("+Math.round((h-s)/h*100)+"%)"}
+[t,c,n].forEach(function(e){e.addEventListener("input",calc)});calc();
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+var g=function(i){return document.getElementById(i).value.trim()};
+if(!g("nm")||!g("em")||!g("co")){alert("Please add your name, contact and country so we can reply.");return}
+var m="Hello Singh Dental Care. I’d like a free treatment plan.\nName: "+g("nm")+"\nContact: "+g("em")+"\nCountry: "+g("co")+"\nTreatment: "+g("tr")+"\nNotes: "+g("ms");
+document.getElementById("ok").style.display="block";
+window.open("https://wa.me/919056190567?text="+encodeURIComponent(m),"_blank")});
+</script>
+</body>
+</html>

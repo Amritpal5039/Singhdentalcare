@@ -460,8 +460,8 @@
     "semantic_hash": ""
   },
   "app/sitemap.ts": {
-    "mtime": 1790772909.2077959,
-    "ast_hash": "f6aadba8764e8893b425b66681c72c92",
+    "mtime": 1794295218.1810548,
+    "ast_hash": "7d83603507d37703fba57d4cae3c57dd",
     "semantic_hash": ""
   },
   "components.json": {
@@ -845,13 +845,73 @@
     "semantic_hash": ""
   },
   "app/shark-tank/page.tsx": {
-    "mtime": 1790945493.3374207,
-    "ast_hash": "9f00cde1fcdd0115120bfd44c4ca1b79",
+    "mtime": 1790947452.5379386,
+    "ast_hash": "c4a8432081875f90559305106035ac51",
     "semantic_hash": ""
   },
   "app/components/actualcomponent/MediaMentions.tsx": {
     "mtime": 1790944529.371091,
     "ast_hash": "6deb5f4adc366ffa4d3f1485521a4cb6",
+    "semantic_hash": ""
+  },
+  "app/international-patients/_components/FaqAccordion.tsx": {
+    "mtime": 1794295062.1563737,
+    "ast_hash": "0aab1303c5ba160ac4d09fcc545cfaf6",
+    "semantic_hash": ""
+  },
+  "app/international-patients/_components/InternationalQuoteForm.tsx": {
+    "mtime": 1794295044.1273298,
+    "ast_hash": "2c6004ec855cd00b2e3ee5818b9ecb0b",
+    "semantic_hash": ""
+  },
+  "app/international-patients/_components/MobileActionBar.tsx": {
+    "mtime": 1794295087.7388659,
+    "ast_hash": "f3527b8d975ed1309692dde2a9d584d3",
+    "semantic_hash": ""
+  },
+  "app/international-patients/_components/SavingsCalculator.tsx": {
+    "mtime": 1794295012.9263203,
+    "ast_hash": "b504c4d155bb559fa2e3f697833652a5",
+    "semantic_hash": ""
+  },
+  "app/international-patients/page.tsx": {
+    "mtime": 1794305985.1926627,
+    "ast_hash": "ab19a4253cb835255b6c0268fd5c7cda",
+    "semantic_hash": ""
+  },
+  "app/singh-dental-international/page.tsx": {
+    "mtime": 1794295192.8924286,
+    "ast_hash": "2643d9e31f7239342e3dac003655ffe0",
+    "semantic_hash": ""
+  },
+  "singh-dental-international.html": {
+    "mtime": 1794292306.9362707,
+    "ast_hash": "52ba0397ade753486247a9ad505233ce",
+    "semantic_hash": ""
+  },
+  "public/images/international/dr-bikram.jpg": {
+    "mtime": 1794294915.1844568,
+    "ast_hash": "1c3342a5a9a0d98635c6a3a6e3dafad6",
+    "semantic_hash": ""
+  },
+  "public/images/international/dr-gagandeep-singh-arora.jpg": {
+    "mtime": 1794294915.185705,
+    "ast_hash": "4fdd231b85b3066e5f934e63e99f70a0",
+    "semantic_hash": ""
+  },
+  "public/images/international/singh-dental-care-spreading-smiles.png": {
+    "mtime": 1794294915.1772745,
+    "ast_hash": "b8f9e7faf3ca94fe8fa2d24ef921a3d4",
+    "semantic_hash": ""
+  },
+  "public/images/international/singh-dental-care.png": {
+    "mtime": 1794294915.1867256,
+    "ast_hash": "b8f9e7faf3ca94fe8fa2d24ef921a3d4",
+    "semantic_hash": ""
+  },
+  "app/international-patients/_components/PatientStoryVideoPlayer.tsx": {
+    "mtime": 1794305952.5528252,
+    "ast_hash": "5ce3f5d30aecd517952ebc5a9e9b00f5",
     "semantic_hash": ""
   }
 }

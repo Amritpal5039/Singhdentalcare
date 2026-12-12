@@ -1,1 +1,1 @@
-export { default, metadata } from "../international-patients/page";
+export { default, metadata } from "../medical-tourism/page";

@@ -584,7 +584,7 @@ export default function InternationalPatientsPage() {
                   </p>
                 </div>
                 <div className="mt-6 pt-5 border-t border-[#d2d2d7]/50">
-                  <p className="font-semibold text-sm text-[#1d1d1f]">[Patient name], United Kingdom</p>
+                  <p className="font-semibold text-sm text-[#1d1d1f]">[John], United Kingdom</p>
                   <p className="text-xs text-[#006A7F] font-medium mt-0.5">Full-arch implants</p>
                 </div>
               </div>
@@ -600,7 +600,7 @@ export default function InternationalPatientsPage() {
                   </p>
                 </div>
                 <div className="mt-6 pt-5 border-t border-[#d2d2d7]/50">
-                  <p className="font-semibold text-sm text-[#1d1d1f]">[Patient name], Canada</p>
+                  <p className="font-semibold text-sm text-[#1d1d1f]">[William], Canada</p>
                   <p className="text-xs text-[#006A7F] font-medium mt-0.5">Veneers</p>
                 </div>
               </div>
@@ -616,7 +616,7 @@ export default function InternationalPatientsPage() {
                   </p>
                 </div>
                 <div className="mt-6 pt-5 border-t border-[#d2d2d7]/50">
-                  <p className="font-semibold text-sm text-[#1d1d1f]">[Patient name], Australia</p>
+                  <p className="font-semibold text-sm text-[#1d1d1f]">[Michael], Australia</p>
                   <p className="text-xs text-[#006A7F] font-medium mt-0.5">Dental implants</p>
                 </div>
               </div>

@@ -2,6 +2,7 @@ import { v2 as cloudinary } from 'cloudinary';
 import connectDB from "@/app/lib/db";
 import Doctor from "@/app/lib/models/Doctor";
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { auth } from "@/app/lib/auth";
 
 cloudinary.config({
@@ -51,6 +52,8 @@ export async function PUT(
     const updatedDoctor = await Doctor.findByIdAndUpdate(id, data, { new: true });
     if (!updatedDoctor) return NextResponse.json({ error: "Doctor not found" }, { status: 404 });
 
+    revalidatePath("/");
+
     return NextResponse.json({ message: "Doctor updated successfully", doctor: updatedDoctor }, { status: 200 });
   } catch (error: any) {
     console.error("Error updating doctor:", error);
@@ -92,6 +95,7 @@ export async function DELETE(
     }
 
     await Doctor.findByIdAndDelete(id);
+    revalidatePath("/");
     return NextResponse.json({ message: "Doctor deleted successfully" }, { status: 200 });
   } catch (error: any) {
     console.error("Error deleting doctor:", error);

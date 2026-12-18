@@ -195,13 +195,13 @@
     "semantic_hash": ""
   },
   "app/api/doctors/[id]/route.ts": {
-    "mtime": 1778476479.454845,
-    "ast_hash": "a6fa28ca7058febc93f59b6548e19f21",
+    "mtime": 1797581379.9972253,
+    "ast_hash": "abbfcbe90fa976e670403e0f7c5db098",
     "semantic_hash": ""
   },
   "app/api/doctors/route.ts": {
-    "mtime": 1778409709.654929,
-    "ast_hash": "771bf0e7db00172305274c33124e7be9",
+    "mtime": 1797581379.9244275,
+    "ast_hash": "aa61cbb560d0a2abbb7eed0a0cdf8986",
     "semantic_hash": ""
   },
   "app/api/hero/route.ts": {
@@ -854,34 +854,9 @@
     "ast_hash": "6deb5f4adc366ffa4d3f1485521a4cb6",
     "semantic_hash": ""
   },
-  "app/international-patients/_components/FaqAccordion.tsx": {
-    "mtime": 1794295062.1563737,
-    "ast_hash": "0aab1303c5ba160ac4d09fcc545cfaf6",
-    "semantic_hash": ""
-  },
-  "app/international-patients/_components/InternationalQuoteForm.tsx": {
-    "mtime": 1794295044.1273298,
-    "ast_hash": "2c6004ec855cd00b2e3ee5818b9ecb0b",
-    "semantic_hash": ""
-  },
-  "app/international-patients/_components/MobileActionBar.tsx": {
-    "mtime": 1794295087.7388659,
-    "ast_hash": "f3527b8d975ed1309692dde2a9d584d3",
-    "semantic_hash": ""
-  },
-  "app/international-patients/_components/SavingsCalculator.tsx": {
-    "mtime": 1794295012.9263203,
-    "ast_hash": "b504c4d155bb559fa2e3f697833652a5",
-    "semantic_hash": ""
-  },
-  "app/international-patients/page.tsx": {
-    "mtime": 1794305985.1926627,
-    "ast_hash": "ab19a4253cb835255b6c0268fd5c7cda",
-    "semantic_hash": ""
-  },
   "app/singh-dental-international/page.tsx": {
-    "mtime": 1794295192.8924286,
-    "ast_hash": "2643d9e31f7239342e3dac003655ffe0",
+    "mtime": 1797059499.5098813,
+    "ast_hash": "4149f3ebf0f1c5554540d07f12a9d2db",
     "semantic_hash": ""
   },
   "singh-dental-international.html": {
@@ -909,9 +884,34 @@
     "ast_hash": "b8f9e7faf3ca94fe8fa2d24ef921a3d4",
     "semantic_hash": ""
   },
-  "app/international-patients/_components/PatientStoryVideoPlayer.tsx": {
+  "app/medical-tourism/_components/FaqAccordion.tsx": {
+    "mtime": 1794295062.1563737,
+    "ast_hash": "0aab1303c5ba160ac4d09fcc545cfaf6",
+    "semantic_hash": ""
+  },
+  "app/medical-tourism/_components/InternationalQuoteForm.tsx": {
+    "mtime": 1797061149.31389,
+    "ast_hash": "2b419f033fccbae4525671c775f66188",
+    "semantic_hash": ""
+  },
+  "app/medical-tourism/_components/MobileActionBar.tsx": {
+    "mtime": 1794295087.7388659,
+    "ast_hash": "f3527b8d975ed1309692dde2a9d584d3",
+    "semantic_hash": ""
+  },
+  "app/medical-tourism/_components/PatientStoryVideoPlayer.tsx": {
     "mtime": 1794305952.5528252,
     "ast_hash": "5ce3f5d30aecd517952ebc5a9e9b00f5",
+    "semantic_hash": ""
+  },
+  "app/medical-tourism/_components/SavingsCalculator.tsx": {
+    "mtime": 1794390702.3973694,
+    "ast_hash": "8c6994b5260686fd5eab8ffb35ae0e31",
+    "semantic_hash": ""
+  },
+  "app/medical-tourism/page.tsx": {
+    "mtime": 1797060688.1149879,
+    "ast_hash": "276c1c57bc3720032f8f89b8b82396e3",
     "semantic_hash": ""
   }
 }

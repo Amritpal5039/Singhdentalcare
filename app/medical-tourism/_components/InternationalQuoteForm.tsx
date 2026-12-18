@@ -105,7 +105,7 @@ export default function InternationalQuoteForm() {
             <p className="text-sm text-[#4b5563] mb-3">Prefer a quick chat right now?</p>
             <a
               href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(
-                "Hello Singh Dental Care, I am visiting your international patient page and would like to speak with a patient coordinator."
+                "Hello Singh Dental Care, I have visiting your medical tourism page and would like to speak with your doctor."
               )}`}
               target="_blank"
               rel="noopener noreferrer"

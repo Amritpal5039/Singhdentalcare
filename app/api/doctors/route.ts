@@ -2,6 +2,7 @@ import { v2 as cloudinary } from 'cloudinary';
 import connectDB from "@/app/lib/db";
 import Doctor from "@/app/lib/models/Doctor";
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 
 import { auth } from "@/app/lib/auth";
 
@@ -49,6 +50,8 @@ export async function POST(request: NextRequest) {
       cloudinaryId,
       order: order || 0,
     });
+
+    revalidatePath("/");
 
     return NextResponse.json({ message: "Doctor added successfully", doctor }, { status: 201 });
   } catch (error: any) {
